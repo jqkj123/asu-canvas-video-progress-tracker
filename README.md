@@ -4,6 +4,11 @@ A Chrome extension for saving and restoring video playback progress on ASU Canva
 
 This extension detects videos embedded in ASU Canvas course pages, records the current playback position, and lets you restore a video to the last saved timestamp.
 
+## Quick Install
+
+- [Install from Chrome Web Store](https://chromewebstore.google.com/detail/asu-canvas-video-progress/cnonognoalnaeanngmdddpfomplhlcep)
+- [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/asucanvas-video-progress/oblmmignfnefajjiidikdmcbfaijblnd)
+
 ## Features
 
 - Detects regular video elements and embedded video iframes on Canvas pages
@@ -14,7 +19,7 @@ This extension detects videos embedded in ASU Canvas course pages, records the c
 - Shows saved progress history in the extension popup
 - Supports ASU Canvas pages and video iframes hosted on `*.file.myqcloud.com`
 
-## Installation
+## Developer Installation
 
 1. Download or clone this repository.
 2. Open Chrome and go to `chrome://extensions/`.
