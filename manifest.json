@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "ASU-Canvas Video progress tracker",
+  "description": "跟踪和保存Canvas平台视频播放进度，自动识别ASU-Canvas平台视频并标记。",
+  "version": "1.0",
+  "icons": {
+    "16": "logo.png",
+    "48": "logo.png",
+    "128": "logo.png"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://canvas.asu.edu/*",
+    "https://*.file.myqcloud.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://canvas.asu.edu/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle",
+      "all_frames": true
+    },
+    {
+      "matches": ["https://*.file.myqcloud.com/*"],
+      "js": ["iframe-content.js"],
+      "all_frames": true
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "logo.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["images/*", "logo.png"],
+      "matches": ["https://canvas.asu.edu/*", "https://*.file.myqcloud.com/*"]
+    }
+  ]
+} 
